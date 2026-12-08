@@ -1,0 +1,2 @@
+# la clave de stripe va en el httpd.conf de xampp, aqui no
+SetEnv FITZONE_URL "http://localhost/fitzoneyovanni"

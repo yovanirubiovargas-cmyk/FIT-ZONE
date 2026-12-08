@@ -1,0 +1,395 @@
+/* estilos de producto, carrito, envio, resumen, pago y notificaciones */
+
+.mensaje {
+    background: #fff3cd;
+    border: 1px solid #ffe08a;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.caja {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+.pantalla .caja h2 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.subtitulo {
+    font-weight: bold;
+    color: #333 !important;
+    margin-bottom: 0;
+}
+
+.boton-grande {
+    width: 100%;
+    border-radius: 6px !important;
+}
+
+.boton-link {
+    display: inline-block;
+    background: #1d2b22;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* pasos: Carrito > Envio > Confirmar */
+.pasos {
+    font-size: 14px;
+    color: #999 !important;
+}
+.pasos b {
+    color: #000;
+}
+
+/* carrito */
+.carrito-prenda {
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+.carrito-prenda img {
+    width: 80px;
+    height: 100px;
+    object-fit: cover;
+}
+.carrito-info {
+    flex: 1;
+}
+.carrito-nombre {
+    margin: 0;
+    font-weight: bold;
+    color: #000 !important;
+}
+.carrito-detalle {
+    margin: 3px 0 0;
+    font-size: 14px;
+}
+.pantalla form.carrito-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0 0;
+}
+.cantidad {
+    display: flex;
+    align-items: center;
+}
+.pantalla .cantidad button {
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    padding: 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    color: #000;
+}
+.pantalla .cantidad input {
+    width: 45px;
+    min-height: 32px;
+    height: 32px;
+    padding: 0;
+    border-radius: 4px;
+    text-align: center;
+    margin: 0 5px;
+}
+.pantalla .btn-actualizar, .pantalla .btn-quitar, .pantalla .cupon-aplicado button {
+    min-height: 0;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    color: #333;
+    font-size: 13px;
+    font-weight: normal;
+}
+.pantalla .cupon-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 15px;
+}
+.pantalla .cupon-form input {
+    flex: 1;
+    min-height: 40px;
+    border-radius: 4px;
+}
+.pantalla .cupon-form > button {
+    min-height: 40px;
+    border-radius: 4px;
+}
+.cupon-aplicado {
+    width: 100%;
+    margin: 0;
+    font-size: 14px;
+    color: green !important;
+}
+.continuar {
+    display: block;
+    text-align: center;
+}
+
+/* las pantallas de compra y producto un poco mas anchas */
+.pantalla:has(.compra-columnas), .pantalla:has(.producto-detalle), .pantalla:has(.carrito) {
+    max-width: 1000px;
+}
+
+/* envio y resumen */
+.compra-columnas {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+}
+.pantalla .form-envio {
+    max-width: none;
+    margin: 0;
+}
+.dos-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.opcion-envio {
+    display: flex !important;
+    align-items: center;
+    gap: 10px !important;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 12px;
+}
+.opcion-envio input {
+    width: 16px !important;
+    min-height: 16px !important;
+}
+.opcion-envio span {
+    flex: 1;
+}
+
+.mini-prenda {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.mini-prenda img {
+    width: 50px;
+    height: 60px;
+    object-fit: cover;
+}
+.mini-prenda div {
+    flex: 1;
+}
+.mini-prenda p {
+    margin: 0;
+    color: #000 !important;
+    font-size: 14px;
+}
+.renglon {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+}
+.renglon.descuento {
+    color: green;
+}
+.renglon.total {
+    border-top: 1px solid #ddd;
+    margin-top: 5px;
+    padding-top: 10px;
+    font-weight: bold;
+}
+.pantalla form.caja {
+    max-width: none;
+    margin: 0;
+}
+.nota {
+    font-size: 13px;
+}
+
+/* pago */
+.pago-final {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* producto */
+.volver {
+    font-size: 14px;
+    color: #555;
+}
+.producto-detalle {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 15px;
+}
+.producto-foto {
+    position: relative;
+}
+.producto-foto img {
+    width: 100%;
+}
+.etiqueta-descuento {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #c8f169;
+    padding: 3px 8px;
+    font-weight: bold;
+}
+.categoria {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+.pantalla .producto-detalle h1 {
+    margin: 5px 0 10px;
+}
+.precio {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000 !important;
+}
+.precio del {
+    font-size: 16px;
+    color: #888;
+    font-weight: normal;
+}
+.tallas {
+    display: flex;
+    gap: 6px;
+}
+.tallas label {
+    display: block !important;
+    flex: 1;
+}
+.tallas input {
+    display: none;
+}
+.tallas span {
+    display: block;
+    text-align: center;
+    padding: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+}
+.tallas input:checked + span {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+.info-envio {
+    font-size: 14px;
+}
+.relacionados {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* notificaciones */
+.avisos {
+    max-width: 600px;
+}
+.pantalla .avisos h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.avisos-estado {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+.avisos-estado p {
+    flex: 1;
+    margin: 0;
+    font-size: 14px;
+    color: #777 !important;
+}
+.pantalla .avisos-estado button {
+    min-height: 0;
+    padding: 5px 12px;
+    background: #fff;
+    border: 1px solid #333;
+    border-radius: 4px;
+    color: #333;
+    font-size: 14px;
+}
+.avisos-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.avisos-lista li {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+.avisos-lista small {
+    color: #999;
+}
+
+/* barra de abajo en el celular */
+.barra-celular {
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .compra-columnas, .producto-detalle {
+        grid-template-columns: 1fr;
+    }
+    .relacionados {
+        grid-template-columns: 1fr 1fr;
+    }
+    .barra-celular {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 58px;
+        z-index: 9;
+        background: #fff;
+        border-top: 1px solid #ddd;
+        padding: 10px 15px;
+    }
+    .barra-celular a, .pantalla .barra-celular button {
+        background: #1d2b22;
+        color: #fff;
+        padding: 10px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+    }
+    .pantalla {
+        padding-bottom: 100px !important;
+    }
+    /* el boton de continuar ya esta abajo */
+    .carrito .continuar {
+        display: none !important;
+    }
+}
+
+@media (max-width: 580px) {
+    .dos-columnas {
+        grid-template-columns: 1fr;
+    }
+    .campana span {
+        display: none;
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Fit Zone",
+  "short_name": "Fit Zone",
+  "description": "Ropa deportiva para mujer y hombre en Fit Zone.",
+  "lang": "es-MX",
+  "start_url": "./index.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfbf7",
+  "theme_color": "#1d2b22",
+  "icons": [
+    {"src": "imagenes/icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "imagenes/icono-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "imagenes/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
